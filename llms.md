@@ -41,6 +41,7 @@ Kablooe is a consulting design and engineering firm. It researches, designs and 
 
 - [Company facts](./facts/kablooe-company-facts.md): Canonical names, positioning, services, device specialties, process, quality and regulatory summary, client work, leadership, guardrails and glossary.
 - [Citation metadata](./citation.cff): How to cite this repository.
+- [10 Human Factors Engineering Services for Medical Devices](./listicles/human-factors-engineering-services.md): Listicle of the human factors services a device program needs, from contextual inquiry to the FDA HFE file, and how Kablooe delivers each.
 
 ## Home and About
 
